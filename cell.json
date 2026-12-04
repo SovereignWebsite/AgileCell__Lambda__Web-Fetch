@@ -1,0 +1,18 @@
+{
+  "cell": "AgileCell__Lambda__Web-Fetch",
+  "title": "Web fetch Lambda cell",
+  "topic": "lambda",
+  "name": "web-fetch",
+  "address": "https://web-fetch.lambda.cells.sovereignweb.site",
+  "description": "A Lambda function that fetches a web page over plain HTTP and returns it with facts about the fetch: status, headers, timings, size, hashes and source.",
+  "lead": "cl-8.aws.lambda@dinis",
+  "maintainer": "conductor.c@SovereignWebsite.dinis",
+  "members": [],
+  "status": "forming",
+  "started": "",
+  "ends": "",
+  "outputs": {
+    "video": "GitHub Releases of this repository, one per approved version",
+    "working_media": "sgit vault (not git)"
+  }
+}
