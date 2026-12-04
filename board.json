@@ -6,9 +6,19 @@
   ],
   "cards": [
     {
-      "id": "B1",
+      "id": "W1",
       "column": "todo",
-      "what": "Write the brief"
+      "what": "Made from AgileCell__Lambda__Base once its hello world runs on the twin"
+    },
+    {
+      "id": "W2",
+      "column": "todo",
+      "what": "SSRF guard (cl-8.aws.security L9): refuse loopback, link-local (the runtime API "
+    },
+    {
+      "id": "W3",
+      "column": "todo",
+      "what": "Output: final URL, status, redirects, headers, timings, size, sha256, content ty"
     }
   ]
 }

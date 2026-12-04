@@ -1,8 +1,18 @@
 {
   "backlog": [
     {
-      "id": "B1",
-      "what": "Write the brief: what the video says, for whom, and how long",
+      "id": "W1",
+      "what": "Made from AgileCell__Lambda__Base once its hello world runs on the twin",
+      "status": "todo"
+    },
+    {
+      "id": "W2",
+      "what": "SSRF guard (cl-8.aws.security L9): refuse loopback, link-local (the runtime API and credentials), private ranges; re-check the address after DNS and on every redirect",
+      "status": "todo"
+    },
+    {
+      "id": "W3",
+      "what": "Output: final URL, status, redirects, headers, timings, size, sha256, content type, body or truncated, fetched_at, region",
       "status": "todo"
     }
   ]
